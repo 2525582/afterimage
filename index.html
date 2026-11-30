@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=25">
+  <link rel="stylesheet" href="style.css?v=26">
 </head>
 <body>
   <div class="intro" id="introOverlay" aria-hidden="true">
@@ -24,7 +24,7 @@
       </div>
       <div class="intro-bar"><span></span></div>
       <p class="intro-pct" id="introPct">0%</p>
-      <p class="intro-line l3">04 RECORDS FOUND</p>
+      <p class="intro-line l3">14 RECORDS FOUND</p>
       <p class="intro-line l4">01 RECORD UNREACHABLE — 応答なし</p>
       <p class="intro-ghost" id="introGhost">SHE IS STILL HERE.</p>
     </div>
@@ -70,7 +70,7 @@
           <div><p class="eyebrow"><span class="eyebrow-line"></span> THE COLLECTION / 01</p><h2 id="indexTitle">THE <em>INDEX</em></h2></div>
           <p class="section-note">SELECT AN EXISTENCE<br><span>記録対象を選択してください</span></p>
         </div>
-        <div class="index-toolbar"><span id="characterCount">04 RECORDS</span><span class="toolbar-rule"></span><span>ARCHIVE STATUS : <b>OPEN</b></span></div>
+        <div class="index-toolbar"><span id="characterCount">14 RECORDS</span><span class="toolbar-rule"></span><span>ARCHIVE STATUS : <b>OPEN</b></span></div>
         <div class="character-grid" id="characterGrid"></div>
         <p class="frag-line">3 FRAGMENTS ARE SLEEPING IN THIS ARCHIVE</p>
         <footer class="screen-footer"><span>AFTERIMAGE ARCHIVE</span><span>END OF INDEX</span></footer>
@@ -93,6 +93,7 @@
             <p class="profile-quote" id="profileQuote">“A character quote goes here.”</p>
             <div class="profile-tags" id="profileTags"></div>
             <div class="detail-grid" id="detailGrid"></div>
+            <a class="source-link" id="profileSource" href="https://2525582.github.io/abyss/" target="_blank" rel="noopener" hidden><span class="source-link-label">LINKED ARCHIVE — 収容記録</span><b>ABYSS // 統合収容監視ターミナル</b><small>この対象の収容記録をABYSSで開く ↗</small></a>
           </div>
         </div>
         <p class="frag-line" id="profileFragment"></p>
@@ -241,7 +242,7 @@
           <p class="about-note">関連記録 — 廃れたアーカイブの探索記録「FRAGMENT」。双子の物語は、そちらにも残されている。<a class="about-link" href="https://2525582.github.io/fragment/" target="_blank" rel="noopener">FRAGMENT を開く</a></p>
           <p class="about-note door-file">UNLOGGED FILE — <a href="https://2525582.github.io/fragment/door.html" target="_blank" rel="noopener">unlogged_door.html</a></p>
           <div class="about-stats">
-            <div><span>RECORDS</span><b id="aboutCount">04</b></div>
+            <div><span>RECORDS</span><b id="aboutCount">14</b></div>
             <div><span>ARCHIVE SYNC</span><b id="aboutSync">0%</b></div>
             <div><span>SEALED FILE</span><b id="aboutSealed">封印中 — SEALED</b></div>
             <div><span>SOUND</span><b>TOPBAR BUTTON</b></div>
@@ -265,11 +266,11 @@
       <p class="menu-head">ARCHIVE SYSTEM — SELECT A FILE</p>
       <nav>
         <button data-nav="entry"><span class="m-num">00</span><span class="m-main">TOP<small>トップ画面</small></span><span class="m-meta">START</span><span class="m-tag">OPEN</span></button>
-        <button data-nav="index"><span class="m-num">01</span><span class="m-main">CHARACTER INDEX<small>キャラ一覧</small></span><span class="m-meta">04 RECORDS</span><span class="m-tag">OPEN</span></button>
+        <button data-nav="index"><span class="m-num">01</span><span class="m-main">CHARACTER INDEX<small>キャラ一覧</small></span><span class="m-meta">14 RECORDS</span><span class="m-tag">OPEN</span></button>
         <button data-nav="wanted"><span class="m-num">02</span><span class="m-main">WANTED<small>指名手配</small></span><span class="m-meta">03 CASES</span><span class="m-tag">OPEN</span></button>
         <button data-nav="relation"><span class="m-num">03</span><span class="m-main">RELATIONSHIP<small>相関図</small></span><span class="m-meta">02 PAIRS</span><span class="m-tag">OPEN</span></button>
-        <button data-nav="quotes"><span class="m-num">04</span><span class="m-main">QUOTES<small>セリフ集</small></span><span class="m-meta">04 VOICES</span><span class="m-tag">OPEN</span></button>
-        <button data-nav="gallery"><span class="m-num">05</span><span class="m-main">GALLERY<small>ギャラリー</small></span><span class="m-meta">04 FRAMES</span><span class="m-tag">OPEN</span></button>
+        <button data-nav="quotes"><span class="m-num">04</span><span class="m-main">QUOTES<small>セリフ集</small></span><span class="m-meta">14 VOICES</span><span class="m-tag">OPEN</span></button>
+        <button data-nav="gallery"><span class="m-num">05</span><span class="m-main">GALLERY<small>ギャラリー</small></span><span class="m-meta">14 FRAMES</span><span class="m-tag">OPEN</span></button>
         <button data-nav="world"><span class="m-num">06</span><span class="m-main">WORLD<small>世界観</small></span><span class="m-meta">READ</span><span class="m-tag">OPEN</span></button>
         <button data-nav="prompts"><span class="m-num">07</span><span class="m-main">PROMPTS<small>プロンプト図鑑</small></span><span class="m-meta">08 ENTRIES</span><span class="m-tag">OPEN</span></button>
         <button data-nav="sealed"><span class="m-num">08</span><span class="m-main">SEALED<small>封印記録</small></span><span class="m-meta" id="menuSealedMeta">LOCKED</span><span class="m-tag">OPEN</span></button>
@@ -297,6 +298,6 @@
 
   <div class="haunt-overlay" id="completeGhost" aria-hidden="true"><p>YOU HAVE SEEN EVERYONE.<span>彼女も、あなたを見ている。</span></p></div>
   <div class="haunt-overlay idle" id="idleGhost" aria-hidden="true"><p>STILL HERE?<span>まだ、ここにいるの？</span></p></div>
-  <script src="script.js?v=25"></script>
+  <script src="script.js?v=26"></script>
 </body>
 </html>
